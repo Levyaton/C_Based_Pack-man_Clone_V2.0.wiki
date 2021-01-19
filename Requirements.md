@@ -1,0 +1,1 @@
+Linux system similar to Ubuntu with the ncurses library [installed](https://www.cyberciti.biz/faq/linux-install-ncurses-library-headers-on-debian-ubuntu-centos-fedora/) 
